@@ -1,0 +1,4 @@
+2026-05-22 00:33:41.558518-04:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "SELECT * [*]USUARIO"
+Syntax error in SQL statement "SELECT * [*]USUARIO"; SQL statement:
+SELECT * USUARIO [42000-232]
